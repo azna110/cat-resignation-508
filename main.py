@@ -1,14 +1,16 @@
 """The Cat's One-Line Resignation Letter.
 
-A house cat formally resigns from living with its human, in one line.
+A house cat formally resigns from living with its human over a
+half-empty bowl and unanswered dawn memos, claims the warm laundry
+as severance, and stays on rent-free, ignoring management.
 """
 
 import os
 
 LINE = (
-    "Dear Management, I resign immediately over the half-empty bowl "
-    "and unanswered 6 a.m. memos; I shall remain here, rent-free, "
-    "ignoring you professionally. —The Cat"
+    "Dear Management, I resign over the half-empty bowl and "
+    "unanswered 6 a.m. memos; severance: warm laundry, occupied "
+    "rent-free; you will be ignored professionally. —The Cat"
 )
 
 
