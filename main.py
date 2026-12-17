@@ -1,23 +1,24 @@
-"""The Cat's One-Line Resignation Letter.
+"""Cat one-line resignation entry for make.fun #508."""
 
-A house cat formally resigns from living with its human over a
-half-empty bowl and unanswered dawn memos, claims the warm laundry
-as severance, and stays on rent-free, ignoring management.
-"""
+from pathlib import Path
 
-import os
-
-LINE = (
-    "Dear Management, I resign over the half-empty bowl and "
-    "unanswered 6 a.m. memos; severance: warm laundry, occupied "
-    "rent-free; you will be ignored professionally. —The Cat"
+ENTRY = (
+    "I resign, effective after this nap: my bowl was half-empty, "
+    "the warm laundry was folded without me, and nobody applauded "
+    "my 3 a.m. hallway zoomies."
 )
 
 
 def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
+    words = ENTRY.split()
+    assert 1 <= len(ENTRY) <= 200, len(ENTRY)
+    assert len(words) <= 25, len(words)
+    assert "\n" not in ENTRY
+    output = Path("/output/entry.txt")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(ENTRY + "\n", encoding="utf-8")
+    print(ENTRY)
+    print(f"chars={len(ENTRY)} words={len(words)}")
 
 
 if __name__ == "__main__":
